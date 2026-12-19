@@ -1,21 +1,41 @@
-# Lakshya - Career & Campus Intelligence
-Built by **Harischandra Prasad Vissamsetti, M.C.A**
+# Lakshya · Career & Campus Intelligence
 
-Challenge: Problem Statement 01, AI-Powered Education & Career Intelligence Platform (admission assistant, student management,
-performance prediction, resume analyzer, career recommendation, learning path, interview assistant).
+AI-powered platform that guides a learner from the first admission question to the first job,
+and gives colleges an early-warning view of students who need support.
+Interface and generated feedback in **English, Telugu and Hindi**.
 
-## Run
-    pip install -r requirements.txt
-    python app.py        # http://127.0.0.1:5000
-    python -m pytest tests
+**Built by Harischandra Prasad Vissamsetti, M.C.A**
 
 ## Modules
-Career Compass (validated skills/interests/subjects, 155 skills, 59 careers) · Progress Predictor (6 inputs, live sliders, GBM model) ·
-Resume ATS Check (keyword match vs role/job description, structure, impact, parse preview) · Learning Path (prerequisite-ordered phases) ·
-Interview Practice (max 7 questions, meaning-based scoring, gibberish/off-topic detection, model answers) ·
-Admission Desk (Class 10 to master's, central/state/deemed/private, FAQ) · Student Manager (roster, early-warning risk, CSV).
-Languages: English, Telugu, Hindi (interface + all generated feedback). No external API is used, so no API page is shown.
+| Module | What it does |
+|---|---|
+| Career Compass | Validated skills, interests and subjects matched to careers |
+| Progress Predictor | Final score, risk level, best next actions (live sliders) |
+| Resume ATS Check | ATS-style score, keyword match to a role or job description |
+| Learning Path | Phased roadmap with weeks, resources and mini projects |
+| Interview Practice | Up to 7 role-based questions, meaning-based scoring |
+| Admission Desk | Routes and institutions from Class 10 to master's |
+| Student Manager | Roster, risk flags, analytics, CSV export |
+
+## Run locally
+    pip install -r requirements.txt
+    python app.py            # open http://127.0.0.1:5000
+    python -m pytest tests   # 7 tests
+
+## Tech stack
+Python · Flask · scikit-learn · pandas · NumPy · SQLite · pypdf · python-docx · HTML/CSS/JavaScript
+
+## Screenshots
+![Home](docs/screens/01_home.png)
+![Career Compass](docs/screens/02_careers.png)
+
+## Documentation
+See `docs/Lakshya_Documentation.pdf`.
 
 ## Honest notes
-Predictor trains on synthetic data (retrain on real anonymised records). Salaries and admission rules are indicative; verify on official sources.
-Career descriptions, interest/subject names and interview question text are English in all languages.
+- The predictor is trained on synthetic data; retrain on real, anonymised records before real use.
+- Salaries and admission rules are indicative; verify on official sources.
+- Some content tables (career descriptions, interview questions) are English only.
+
+## License
+MIT (add a LICENSE file if you want to open-source it)
