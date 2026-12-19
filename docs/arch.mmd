@@ -1,0 +1,17 @@
+flowchart LR
+ U[Student / College user<br/>Browser: EN · తెలుగు · हिन्दी] --> UI[Lakshya web UI<br/>HTML · CSS · JavaScript]
+ UI -->|JSON + X-Lang header| API[Flask REST layer<br/>app.py]
+ API --> V[Vocabulary validator<br/>alias + fuzzy match]
+ API --> C[Career engine<br/>TF-IDF + overlap]
+ API --> P[Predictor<br/>Gradient Boosting]
+ API --> R[Resume ATS engine<br/>pypdf · python-docx]
+ API --> L[Learning-path engine<br/>prereq graph]
+ API --> I[Interview scorer<br/>concepts + TF-IDF]
+ API --> A[Admission engine<br/>rules + FAQ retrieval]
+ API --> S[(SQLite<br/>students)]
+ V --> K[(Knowledge base<br/>skills · careers · interview · admission)]
+ C --> K
+ L --> K
+ I --> K
+ A --> K
+ P --> M[(model.joblib)]
