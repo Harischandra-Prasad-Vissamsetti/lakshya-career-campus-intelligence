@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lakshya · Career & Campus Intelligence</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236d5efc'/%3E%3Cstop offset='1' stop-color='%23ff5ea8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='white' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='6' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d5efc"/><stop offset=".55" stop-color="#ff5ea8"/><stop offset="1" stop-color="#ffb347"/></linearGradient></defs></svg>
+<div class="shell">
+<aside class="side" id="side">
+  <a class="brand" href="#home" aria-label="Lakshya home">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="19" fill="url(#lg)"/><circle cx="32" cy="32" r="17" fill="none" stroke="#fff" stroke-width="5" opacity=".92"/><circle cx="32" cy="32" r="6" fill="#fff"/><path d="M33 31 L52 12 M52 12 h-11 M52 12 v11" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span class="word"><b>Lakshya</b><small data-i18n="tagline">Career · Campus · Confidence</small></span>
+  </a>
+  <nav id="nav">
+    <a href="#home" data-v="home"><i style="--c:#6d5efc">⌂</i><span data-i18n="n_home">Home</span></a>
+    <a href="#careers" data-v="careers"><i style="--c:#8b5cf6">◎</i><span data-i18n="n_careers">Career Compass</span></a>
+    <a href="#predict" data-v="predict"><i style="--c:#06b6d4">↗</i><span data-i18n="n_predict">Progress Predictor</span></a>
+    <a href="#resume" data-v="resume"><i style="--c:#10b981">✓</i><span data-i18n="n_resume">Resume ATS Check</span></a>
+    <a href="#path" data-v="path"><i style="--c:#f59e0b">☰</i><span data-i18n="n_path">Learning Path</span></a>
+    <a href="#interview" data-v="interview"><i style="--c:#f43f5e">✦</i><span data-i18n="n_interview">Interview Practice</span></a>
+    <a href="#admission" data-v="admission"><i style="--c:#3b82f6">⚑</i><span data-i18n="n_admission">Admission Desk</span></a>
+    <a href="#students" data-v="students"><i style="--c:#fb923c">▤</i><span data-i18n="n_students">Student Manager</span></a>
+  </nav>
+  <div class="credit"><small data-i18n="built">Built by</small><b>Harischandra Prasad Vissamsetti</b><span>M.C.A</span></div>
+</aside>
+<div class="main">
+<header class="top">
+  <button class="burger" id="burger" aria-label="Menu">☰</button>
+  <div class="grow"></div>
+  <select id="lang" aria-label="Language"><option value="en">English</option><option value="te">తెలుగు</option><option value="hi">हिन्दी</option></select>
+  <button id="theme" class="ghost" aria-label="Theme">◐</button>
+</header>
+<main>
+
+<section class="view" id="v-home">
+  <div class="hero"><div>
+    <span class="chip-h" data-i18n="h_tag">Education & Career Intelligence Platform</span>
+    <h1 data-i18n="h_title">Find your <em>lakshya</em>. Then reach it.</h1>
+    <p class="lead" data-i18n="h_lead">One companion from the first admission question to the first job offer: career matching, progress prediction, ATS resume scoring, learning paths, interview practice, admissions for every class and a college student manager.</p>
+    <a class="btn" href="#careers" data-i18n="h_cta">Start with Career Compass</a> <a class="btn ghost" href="#admission" data-i18n="h_cta2">Explore admissions</a>
+  </div>
+  <div class="orb"><div class="o1"></div><div class="o2"></div><div class="o3"></div>
+    <div class="stat"><b id="hs-skills">–</b><span data-i18n="s_skills">skills recognised</span></div>
+    <div class="stat"><b id="hs-careers">–</b><span data-i18n="s_careers">careers mapped</span></div>
+    <div class="stat"><b id="hs-inst">–</b><span data-i18n="s_inst">institutions & routes</span></div></div></div>
+  <div class="bento" id="bento"></div>
+</section>
+
+<section class="view" id="v-careers" style="--a:#8b5cf6;--a2:#d946ef">
+  <h1 data-i18n="c_title">Career Compass</h1><p class="lead" data-i18n="c_lead">Type or pick what you know and enjoy. Every entry is validated: recognised items turn green, near-misses offer a fix, unknown words are rejected.</p>
+  <div class="two"><form class="card" id="cf">
+    <label data-i18n="c_skills">Your skills</label><div class="tags" data-kind="skill" id="t-skill"></div>
+    <div class="picker"><select id="skcat"></select><div class="chips" id="skchips"></div></div>
+    <label data-i18n="c_interests">Interests</label><div class="tags" data-kind="interest" id="t-interest"></div><div class="chips" id="inchips"></div>
+    <label data-i18n="c_subjects">Favourite subjects</label><div class="tags" data-kind="subject" id="t-subject"></div><div class="chips" id="sbchips"></div>
+    <button class="btn" id="cgo" data-i18n="c_go">Find my careers</button><div id="cerr"></div></form>
+  <div id="cout"><div class="empty" data-i18n="c_empty">Your career matches will appear here.</div></div></div>
+</section>
+
+<section class="view" id="v-predict" style="--a:#06b6d4;--a2:#3b82f6">
+  <h1 data-i18n="p_title">Progress Predictor</h1><p class="lead" data-i18n="p_lead">Move the sliders to match your current semester. The prediction updates live and shows what will help most.</p>
+  <div class="two"><div class="card" id="pf"></div><div id="pout"></div></div>
+  <details class="note"><summary data-i18n="p_how">How this works</summary><p data-i18n="p_how_t">A gradient-boosting model trained on a documented synthetic dataset estimates your final score and the probability of falling below 55. It supports mentors and students; it is not a verdict. Retrain on real, anonymised college records before relying on it.</p></details>
+</section>
+
+<section class="view" id="v-resume" style="--a:#10b981;--a2:#06b6d4">
+  <h1 data-i18n="r_title">Resume ATS Check</h1><p class="lead" data-i18n="r_lead">Upload a PDF, DOCX or TXT (or paste text). Add a target role or job description to score keyword match the way applicant-tracking systems do.</p>
+  <div class="two"><form class="card" id="rf">
+    <label data-i18n="r_file">Resume file</label><input type="file" id="rfile" accept=".pdf,.docx,.txt">
+    <label data-i18n="r_text">…or paste resume text</label><textarea id="rtext" rows="5"></textarea>
+    <label data-i18n="r_role">Target role</label><select id="rrole"></select>
+    <label data-i18n="r_jd">Job description (optional)</label><textarea id="rjd" rows="4"></textarea>
+    <button class="btn" id="rgo" data-i18n="r_go">Run ATS check</button><div id="rerr"></div></form>
+  <div id="rout"><div class="empty" data-i18n="r_empty">Your ATS report will appear here.</div></div></div>
+</section>
+
+<section class="view" id="v-path" style="--a:#f59e0b;--a2:#f43f5e">
+  <h1 data-i18n="l_title">Learning Path</h1><p class="lead" data-i18n="l_lead">Choose a target career and/or type any skills you want. Skills are recognised and validated, prerequisites are added automatically.</p>
+  <div class="two"><form class="card" id="lf">
+    <label data-i18n="l_career">Target career</label><select id="lcareer"></select>
+    <label data-i18n="l_target">Extra skills to learn</label><div class="tags" data-kind="skill" id="t-target"></div>
+    <label data-i18n="l_current">Skills you already have</label><div class="tags" data-kind="skill" id="t-current"></div>
+    <div class="row"><div><label data-i18n="l_level">Level</label><select id="llevel"><option value="beginner" data-i18n="beginner">Beginner</option><option value="intermediate" data-i18n="intermediate">Intermediate</option><option value="advanced" data-i18n="advanced">Advanced</option></select></div>
+    <div><label data-i18n="l_hpw">Hours / week</label><input id="lhpw" type="number" min="1" max="80" value="10"></div></div>
+    <button class="btn" id="lgo" data-i18n="l_go">Build my path</button><div id="lerr"></div></form>
+  <div id="lout"><div class="empty" data-i18n="l_empty">Your roadmap will appear here.</div></div></div>
+</section>
+
+<section class="view" id="v-interview" style="--a:#f43f5e;--a2:#fb923c">
+  <h1 data-i18n="i_title">Interview Practice</h1><p class="lead" data-i18n="i_lead">A focused round of up to 7 real, role-related questions. Any answer is evaluated on meaning, not just trained keywords.</p>
+  <div class="card" id="isetup"><div class="row"><div><label data-i18n="i_track">Interview track</label><select id="itrack"></select></div>
+    <div><label data-i18n="i_n">Questions (max 7)</label><input id="in" type="number" min="1" max="7" value="7"></div></div>
+    <button class="btn" id="igo" data-i18n="i_start">Start interview</button></div>
+  <div id="iroom"></div>
+</section>
+
+<section class="view" id="v-admission" style="--a:#3b82f6;--a2:#8b5cf6">
+  <h1 data-i18n="a_title">Admission Desk</h1><p class="lead" data-i18n="a_lead">For every stage: Class 10 / SSC, Intermediate, diploma, degree and master's. Central, state, deemed and private institutions.</p>
+  <div class="two"><form class="card" id="af">
+    <label data-i18n="a_level">I have completed</label><select id="alevel"></select>
+    <label data-i18n="a_stream">Stream / discipline</label><select id="astream"></select>
+    <label data-i18n="a_pct">Marks (%)</label><input id="apct" type="number" min="0" max="100" step="0.1" value="65">
+    <div class="row"><div><label data-i18n="a_state">State</label><select id="astate"></select></div><div><label data-i18n="a_cat">Institution type</label><select id="acat"></select></div></div>
+    <button class="btn" id="ago" data-i18n="a_go">Show my options</button><div id="aerr"></div></form>
+  <div id="aout"><div class="empty" data-i18n="a_empty">Eligible routes and institutions will appear here.</div></div></div>
+  <div class="card" style="margin-top:18px"><h3 data-i18n="a_ask">Ask the admission desk</h3><div class="row ask"><input id="aq" data-i18n-ph="a_ph" placeholder="e.g. documents needed, scholarships, gap year"><button class="btn" id="aqgo" data-i18n="ask">Ask</button></div>
+    <div id="aqout"></div><div class="chips" id="aqrel"></div>
+    <div class="verify"><b data-i18n="a_verify">Verify recognition:</b> <a href="https://www.ugc.gov.in" target="_blank" rel="noopener">UGC</a> · <a href="https://www.aicte-india.org" target="_blank" rel="noopener">AICTE</a> · <a href="https://www.nmc.org.in" target="_blank" rel="noopener">NMC</a> · <a href="https://www.naac.gov.in" target="_blank" rel="noopener">NAAC</a> · <a href="https://www.nirfindia.org" target="_blank" rel="noopener">NIRF</a> · <a href="https://scholarships.gov.in" target="_blank" rel="noopener">Scholarships</a></div></div>
+</section>
+
+<section class="view" id="v-students" style="--a:#fb923c;--a2:#f59e0b">
+  <h1 data-i18n="s_title">Student Manager</h1><p class="lead" data-i18n="s_lead">A clean roster with early-warning risk. Only the data that matters.</p>
+  <div class="kpis" id="skpi"></div>
+  <div class="two"><div class="card"><h3 data-i18n="s_attn">Needs attention</h3><div id="sattn"></div><h3 style="margin-top:18px" data-i18n="s_prog">Average predicted score by programme</h3><div id="sprog"></div></div>
+  <form class="card" id="sf"><h3 data-i18n="s_add">Add student</h3><div class="row"><input id="sn" data-i18n-ph="s_name" placeholder="Name" required><input id="sr" data-i18n-ph="s_roll" placeholder="Roll no." required></div>
+    <div class="row"><input id="sp" data-i18n-ph="s_progm" placeholder="Programme" list="progs"><input id="ss" type="number" min="1" max="12" placeholder="Sem" value="1"></div><datalist id="progs"><option>BCA<option>B.Tech CSE<option>B.Com<option>MBA<option>MCA</datalist>
+    <div class="row3" id="sfeat"></div><button class="btn" data-i18n="s_save">Save student</button><div id="serr"></div></form></div>
+  <div class="card" style="margin-top:18px"><div class="row ask"><input id="sq" data-i18n-ph="s_search" placeholder="Search name or roll no."><select id="srisk"><option value="" data-i18n="all">All risk</option><option>High</option><option>Medium</option><option>Low</option></select>
+    <a class="btn ghost" href="/api/students/export.csv" data-i18n="s_csv">Export CSV</a><button class="btn ghost" id="sdemo" data-i18n="s_clear">Clear demo data</button></div>
+    <div class="tw"><table id="stab"></table></div></div>
+</section>
+
+<footer class="foot"><span data-i18n="built">Built by</span> <b>Harischandra Prasad Vissamsetti</b>, M.C.A · Lakshya 2026 · <span data-i18n="foot">Guidance is indicative; verify details on official sources.</span></footer>
+</main></div>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body></html>
