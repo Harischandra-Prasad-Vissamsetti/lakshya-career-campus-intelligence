@@ -1,0 +1,7 @@
+flask>=3.0
+scikit-learn>=1.4
+numpy
+pandas
+joblib
+pypdf
+python-docx
